@@ -6,7 +6,7 @@ spring:
           google:
             client-id: ${CLIENT_ID}
             client-secret: ${CLIENT_SECRET}
-            redirect-uri: ${REDIRECT-URI}
+            redirect-uri: ${REDIRECT_URI}
             scope:
               - email
               - profile
@@ -48,8 +48,8 @@ spring:
       database: ${MONGODB_DATABASE_NAME}
 
   redis:
-    host: 172.31.6.163
-    port: 6379
+    host: ${REDIS_HOST:localhost}
+    port: ${REDIS_PORT:6379}
 
 springdoc:
   swagger-ui:

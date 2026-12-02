@@ -1,0 +1,5 @@
+# Explicit local profile; production schema changes remain separately managed.
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
